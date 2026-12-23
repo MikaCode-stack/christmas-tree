@@ -4,7 +4,7 @@
 window.TREE_CONFIG = {
   intro: {
     title: `Why would you need Abeto when you have a boyfriend like me?`,
-    subtitle: `I made you your own tree.`,
+    subtitle: `I made you your own tree do malin. (Mo pa kav laisse 1 sel gift moi)`,
     gif: `./assets/intro.gif`,
     gifAlt: `A funny GIF`,
     button: `Open`
